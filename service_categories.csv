@@ -31,8 +31,8 @@ item,part_no,product,category,band,sub_category,grade
 0143,01431,Cooling System Multi-treatment,Cooling,COOLING,Cooling Treatment,
 0144,01441,Diesel Purge,Diesel,DIESEL,Fuel System Service,
 0145,01451,Advanced Diesel Treatment,Diesel,DIESEL,Fuel Additive,
-0147,01474,Gear Guard Plus SAE 75W-85,Driveline,DRIVELINE,Gear Oil,75W-85
-0148,01484,Gear Guard,Driveline,DRIVELINE,Gear Oil,75W-140
+0147,01471,Gear Guard Plus SAE 75W-85,Driveline,DRIVELINE,Gear Oil,75W-85
+0148,01481,Gear Guard,Driveline,DRIVELINE,Gear Oil,75W-140
 0149,0149,Limited-slip Concentrate,Driveline,DRIVELINE,Gear Additive,
 0150,0150,Battery Cleaner & Leak Detector,Shop & General,,Battery,
 0151,01511,Engine-oil Supplement,Engine Oil,ENGINE,Oil Treatment,
@@ -43,31 +43,31 @@ item,part_no,product,category,band,sub_category,grade
 0411,04113,Multi-vehicle Synthetic ATF,Transmission,TRANSMISSION,ATF,ATF
 0412,04123,Engine Flush Solution,Engine Oil,ENGINE,Engine Cleaner,
 0413,04133,Premium Synthetic ATF-LV,Transmission,TRANSMISSION,ATF,ATF LV
-0414,04144,Gear Guard SAE 75W-90,Driveline,DRIVELINE,Gear Oil,75W-90
-0415,04154,Ultra Shift,Transmission,TRANSMISSION,Manual Trans Fluid,Ultra Shift
+0414,04141,Gear Guard SAE 75W-90,Driveline,DRIVELINE,Gear Oil,75W-90
+0415,04152,Ultra Shift,Transmission,TRANSMISSION,Manual Trans Fluid,Ultra Shift
 0416,04163,Multi-vehicle Synthetic ATF-clear,Transmission,TRANSMISSION,ATF,ATF Clear
-0417,04174,Multi-vehicle Synthetic CVT Fluid,Transmission,TRANSMISSION,CVT Fluid,CVT
+0417,04172,Multi-vehicle Synthetic CVT Fluid,Transmission,TRANSMISSION,CVT Fluid,CVT
 0418,04181,Universal CVT Conditioner,Transmission,TRANSMISSION,Transmission Treatment,
 0419,04191,Universal Transmission Conditioner,Transmission,TRANSMISSION,Transmission Treatment,
 0420,04203,Multi-vehicle Synthetic ATF - Blue,Transmission,TRANSMISSION,ATF,ATF Blue
-0421,04214,Synthetic High-performance ULV ATF,Transmission,TRANSMISSION,ATF,ATF ULV
-0426,04264,Synthetic DCT Fluid,Transmission,TRANSMISSION,DCT Fluid,DCT
-0427,04274,Gear Guard Plus SAE 75W-90,Driveline,DRIVELINE,Gear Oil,75W-90
-0428,04284,Gear Guard Plus SAE 75W-140,Driveline,DRIVELINE,Gear Oil,75W-140
-0429,04294,MTF Manual Transmission Fluid,Transmission,TRANSMISSION,Manual Trans Fluid,MTF
+0421,04211,Synthetic High-performance ULV ATF,Transmission,TRANSMISSION,ATF,ATF ULV
+0426,04261,Synthetic DCT Fluid,Transmission,TRANSMISSION,DCT Fluid,DCT
+0427,04271,Gear Guard Plus SAE 75W-90,Driveline,DRIVELINE,Gear Oil,75W-90
+0428,04281,Gear Guard Plus SAE 75W-140,Driveline,DRIVELINE,Gear Oil,75W-140
+0429,04291,MTF Manual Transmission Fluid,Transmission,TRANSMISSION,Manual Trans Fluid,MTF
 0431,0431,Dissolve GDI Intake Cleaner,Fuel & Air Intake,FUEL,Fuel System Service,
 0432,0432,Enhance Fuel System Cleaner,Fuel & Air Intake,FUEL,Tank Additive,
 0433,0433,Restore Combustion Chamber Cleaner,Fuel & Air Intake,FUEL,Fuel System Service,
 0435,0435,GDI Intake Valve Cleaner,Fuel & Air Intake,FUEL,Fuel System Service,
 0436,0436,Diesel EGR System Cleaner,Diesel,DIESEL,Emissions,
 0437,04371,Cat & O2 Sensor Cleaner,Fuel & Air Intake,FUEL,Tank Additive,
-0438,04384,Ultra Shift LV,Transmission,TRANSMISSION,Manual Trans Fluid,Ultra Shift LV
+0438,04381,Ultra Shift LV,Transmission,TRANSMISSION,Manual Trans Fluid,Ultra Shift LV
 0439,0439,Disperse,Engine Oil,ENGINE,Engine Cleaner,
 0440,0440,Recover,Engine Oil,ENGINE,Engine Cleaner,
 0442,0442,Boost,Fuel & Air Intake,FUEL,Tank Additive,
 0444,0444,Advanced Cooling System Protection,Cooling,COOLING,Cooling Treatment,
 0445,04451,Cooling System Protector,Cooling,COOLING,Cooling Treatment,
-0446,0446,Shyft Premium ATF Treatment,Transmission,TRANSMISSION,Transmission Treatment,
+0446,04461,Shyft Premium ATF Treatment,Transmission,TRANSMISSION,Transmission Treatment,
 0447,0447,Synthetic High-performance ULV ATF Clear,Transmission,TRANSMISSION,ATF,ATF ULV Clear
 0448,0448,Direct GDI Fuel-injector Cleaner,Fuel & Air Intake,FUEL,Fuel System Service,
 0449,0449,Thrust Octane Booster,Fuel & Air Intake,FUEL,Tank Additive,
@@ -76,15 +76,15 @@ item,part_no,product,category,band,sub_category,grade
 04533P,04533P,Heavy-Duty Antifreeze / Coolant,Cooling,COOLING,Coolant,Heavy-Duty
 0501,05011,Motor-oil Supplement,Engine Oil,ENGINE,Oil Treatment,
 05911,05911,Pre-treatment & Deodorizing Solution,HVAC & Cabin,,Odor Control,
-0600,06004,Heavy-duty DOT 3 Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 3
-0601,06014,Heavy-duty DOT 4 Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 4
+0600,06002,Heavy-duty DOT 3 Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 3
+0601,06012,Heavy-duty DOT 4 Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 4
 0602,0602,Ultra DOT 5.1 Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 5.1
-0603,06034,Ultra DOT 4-LV Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 4-LV
+0603,06032,Ultra DOT 4-LV Brake Fluid,Brake,BRAKE,Brake Fluid,DOT 4-LV
 0604,0604,Power Steering Flush Solution,Power Steering,STEERING,PS Service Solution,
 0611,06113,Premium Synthetic ATF - Red,Transmission,TRANSMISSION,ATF,ATF Red
 06114,06114,All-season Washer Solvent,Shop & General,,Washer Fluid,
 0612,0612,Ultima Synthetic Power Steering Fluid,Power Steering,STEERING,PS Fluid,PS Synthetic
-0617,06174,Electric Power Steering Fluid,Power Steering,STEERING,PS Fluid,EPS
+0617,06172,Electric Power Steering Fluid,Power Steering,STEERING,PS Fluid,EPS
 0618,0618,Tech Grade Power Steering Fluid,Power Steering,STEERING,PS Fluid,PS Tech Grade
 0620,0620,Arctic Blast,HVAC & Cabin,,A/C Treatment,
 0627,0627,Cold Protect Cold Weather Diesel Treatment,Diesel,DIESEL,Fuel Additive,

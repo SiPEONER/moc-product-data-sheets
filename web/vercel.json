@@ -4,25 +4,216 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "moc-product-data-sheets-web\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "moc-product-data-sheets-web\\.vercel\\.app"
+        }
+      ],
       "destination": "https://datasheets.mocproducts.app/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "moc-product-data-sheets-web-bnd-fish\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "moc-product-data-sheets-web-bnd-fish\\.vercel\\.app"
+        }
+      ],
       "destination": "https://datasheets.mocproducts.app/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "moc-product-data-sheets-web-git-main-bnd-fish\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "moc-product-data-sheets-web-git-main-bnd-fish\\.vercel\\.app"
+        }
+      ],
       "destination": "https://datasheets.mocproducts.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/01474.png",
+      "destination": "/images/full/01471.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/01484.png",
+      "destination": "/images/full/01481.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04144.png",
+      "destination": "/images/full/04141.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04154.png",
+      "destination": "/images/full/04152.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04174.png",
+      "destination": "/images/full/04172.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04214.png",
+      "destination": "/images/full/04211.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04264.png",
+      "destination": "/images/full/04261.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04274.png",
+      "destination": "/images/full/04271.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04284.png",
+      "destination": "/images/full/04281.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04294.png",
+      "destination": "/images/full/04291.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/04384.png",
+      "destination": "/images/full/04381.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/06004.png",
+      "destination": "/images/full/06002.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/06014.png",
+      "destination": "/images/full/06012.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/06034.png",
+      "destination": "/images/full/06032.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/06174.png",
+      "destination": "/images/full/06172.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/full/0446.png",
+      "destination": "/images/full/04461.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/01474.png",
+      "destination": "/images/web_800/01471.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/01484.png",
+      "destination": "/images/web_800/01481.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04144.png",
+      "destination": "/images/web_800/04141.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04154.png",
+      "destination": "/images/web_800/04152.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04174.png",
+      "destination": "/images/web_800/04172.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04214.png",
+      "destination": "/images/web_800/04211.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04264.png",
+      "destination": "/images/web_800/04261.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04274.png",
+      "destination": "/images/web_800/04271.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04284.png",
+      "destination": "/images/web_800/04281.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04294.png",
+      "destination": "/images/web_800/04291.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/04384.png",
+      "destination": "/images/web_800/04381.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/06004.png",
+      "destination": "/images/web_800/06002.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/06014.png",
+      "destination": "/images/web_800/06012.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/06034.png",
+      "destination": "/images/web_800/06032.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/06174.png",
+      "destination": "/images/web_800/06172.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/web_800/0446.png",
+      "destination": "/images/web_800/04461.png",
       "permanent": true
     }
   ],
   "headers": [
-    { "source": "/pdfs/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
-    { "source": "/tsb/pdf/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] }
+    {
+      "source": "/pdfs/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/tsb/pdf/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
   ]
 }
