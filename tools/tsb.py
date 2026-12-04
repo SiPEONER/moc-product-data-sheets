@@ -117,7 +117,7 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <title>{{ t.title }} // {{ t.docno }} // MOC Products</title><meta name="description" content="{{ t.lead }}">
 {% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}<link rel="canonical" href="{{ base }}/tsb/{{ t.id }}">
 <meta property="og:title" content="{{ t.title }} // MOC Technical Service Bulletin"><meta property="og:description" content="{{ t.lead }}"><meta property="og:image" content="{{ base }}/og-logo.png"><meta name="twitter:card" content="summary">
-<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="tsb.css"></head><body>
+<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="preload" href="../fonts/Montserrat-Black.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="tsb.css"></head><body>
 <a href="#main" class="skip-link">Skip to the bulletin{{ "s" if bulletins is defined else "" }}</a>
 <div class="page"><div class="sheet">
 {{ masthead }}
@@ -143,7 +143,7 @@ INDEX = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <title>Technical Service Bulletins // MOC Products</title><meta name="description" content="MOC Products Technical Service Bulletins: new adapters, tools and machine upgrades from the Machine & Equipment Department.">
 {% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}<link rel="canonical" href="{{ base }}/tsb/">
 <meta property="og:title" content="Technical Service Bulletins // MOC Products"><meta property="og:image" content="{{ base }}/og-logo.png"><meta name="twitter:card" content="summary">
-<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="tsb.css"></head><body>
+<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="preload" href="../fonts/Montserrat-Black.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="tsb.css"></head><body>
 <a href="#main" class="skip-link">Skip to the bulletin{{ "s" if bulletins is defined else "" }}</a>
 <div class="page"><div class="sheet">
 {{ masthead }}

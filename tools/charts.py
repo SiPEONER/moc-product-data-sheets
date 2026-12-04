@@ -106,7 +106,7 @@ INDEX = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <title>Compatibility Charts // MOC Products</title><meta name="description" content="Fluid and coolant compatibility charts for MOC Products: ATF, CVT, DCT/DSG and coolant.">
 {% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}<link rel="canonical" href="{{ base }}/charts/">
 <meta property="og:title" content="Compatibility Charts // MOC Products"><meta property="og:image" content="{{ base }}/og-logo.png"><meta name="twitter:card" content="summary">
-<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="chart.css"></head><body>
+<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="preload" href="../fonts/Montserrat-Black.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="chart.css"></head><body>
 <a href="#main" class="skip-link">Skip to the charts</a>
 <div class="page"><div class="sheet">
 {{ nav }}
