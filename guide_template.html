@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ g.title }} // {{ g.brand.name }} {{ g.product }} // MOC Products</title>
+<meta name="description" content="{{ g.description }}">
+{% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ base }}/guides/{{ g.slug }}">
+<meta property="og:title" content="{{ g.title }} // {{ g.brand.name }} {{ g.product }}">
+<meta property="og:description" content="{{ g.description }}">
+<meta property="og:image" content="{{ base }}/og-logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/Montserrat-Black.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to the lookup</a>
+<div class="page">
+<div class="sheet">
+  {{ nav }}
+  {% if g.status == 'draft' %}<p class="draft micro">Draft // Pending {{ g.brand.name }} data review // Not for distribution</p>{% endif %}
+
+  <main id="main">
+    <header class="hero in">
+      <div class="brandrow"><img class="blogo" src="brands/{{ g.brand.logo }}" alt="{{ g.brand.name }}" width="52" height="65"><p class="micro">{{ g.brand.name }} // {{ g.product }}<br><span class="micro-reg">Doc no. {{ g.docno }} // Application guide // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}</span></p></div>
+      <h1 class="title">{{ g.title }}</h1>
+      <p class="lead">{{ g.lead }}</p>
+      <div class="actions">
+        {% for p in g.pdfs %}<a class="btn{{ ' btn-solid' if loop.first }}" href="pdf/{{ p.file }}" download>{{ p.label }} <svg viewBox="0 0 16 16" class="arrow" aria-hidden="true"><path d="M8 2 V13 M4 9 L8 13 L12 9" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square"/></svg></a>{% endfor %}
+      </div>
+    </header>
+
+    <section class="lookup" aria-labelledby="s1">
+      <div class="sec-head in"><h2 id="s1" class="sec-title">01 // Find the weight</h2><span class="micro" id="stepno">Step 1 of 2</span></div>
+
+      <div class="step in" id="step-make">
+        <p class="ask">Which make?</p>
+        <form class="search" role="search" onsubmit="return false"><label class="sr-only" for="q">Find a make</label><input class="field" id="q" type="search" placeholder="Type a make, e.g. Toyota" autocomplete="off"></form>
+        <div class="choices makes" id="makes">{% for m in g.makes %}<button type="button" class="choice" data-make="{{ m.key }}">{{ m.make }}</button>{% endfor %}</div>
+        <p class="empty" id="nomake" hidden>That make is not in this guide. Check the flange: if it is flangeless, or under 3/16 in deep, use an adhesive weight.</p>
+      </div>
+
+      <div class="step in" id="step-type" hidden>
+        <p class="crumb"><button type="button" class="back" data-back="make">Make</button> <b id="t-make"></b></p>
+        <p class="ask">Car or truck?</p>
+        <div class="choices" id="types"></div>
+      </div>
+
+      <div class="step in" id="step-year" hidden>
+        <p class="crumb"><button type="button" class="back" data-back="make">Make</button> <b id="y-make"></b></p>
+        <p class="ask">Which model year?</p>
+        <div class="choices years" id="years"></div>
+        <p class="hint micro micro-reg">This guide covers {{ g.years[0] }} to {{ g.years[-1] }}.</p>
+      </div>
+
+      <div class="step in" id="step-result" hidden aria-live="polite">
+        <p class="crumb"><button type="button" class="back" data-back="make">Start over</button> <b id="r-what"></b></p>
+        <div id="answer"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="s2">
+      <div class="sec-head in"><h2 id="s2" class="sec-title">02 // All makes A to Z</h2><span class="micro">{{ g.makes|length }} makes</span></div>
+      <dl class="az">
+        {% for r in g.az %}<div class="azrow in"><dt>{{ r.make }}{% if r.group %} <span>{{ r.group }}</span>{% endif %}</dt><dd>{% for s in r.spans %}<span class="span">{% for c in s.codes %}<span class="chip c-{{ c|lower }}">{{ c }}</span>{% endfor %}{% if r.spans|length > 1 %}<span class="yrs">{{ s.years }}</span>{% endif %}</span>{% endfor %}</dd></div>
+        {% endfor %}
+      </dl>
+    </section>
+
+    <section aria-labelledby="s3">
+      <div class="sec-head in"><h2 id="s3" class="sec-title">03 // Clip profiles</h2><span class="micro">Match the clip to the flange</span></div>
+      <div class="cards profiles">
+        {% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div class="prof"><img src="img/{{ g.slug }}/{{ c.art }}" alt="{{ k }} clip profile"><span class="chip big c-{{ k|lower }}">{{ k }}</span><span class="micro">{{ c.kind }}</span><span>{{ c.note }}</span></div>
+        {% endfor %}<div class="prof"><img src="img/{{ g.slug }}/flange-depth.svg" alt="Flange depth, 3/16 in minimum"><span class="chip big c-adhesive">Adhesive</span><span class="micro">Under 3/16 in or no flange</span><span>{{ g.flange_depth }}</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="s4" id="install">
+      <div class="sec-head in"><h2 id="s4" class="sec-title">04 // Install</h2><span class="micro">Clip-on and adhesive</span></div>
+      <div class="installs">
+        {% for key in ['clip','adhesive'] %}{% set ins = g.install[key] %}<div class="ins in" id="install-{{ key }}"><h3 class="micro">{{ ins.title }}</h3><ol>{% for img, t in ins.steps %}<li><img src="img/{{ g.slug }}/{{ img }}" alt="" width="240" height="165"><span>{{ t }}</span></li>{% endfor %}</ol></div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <div class="facts in">
+      <div><h2>Important</h2>{% for n in g.notes %}<p>{{ n }}</p>{% endfor %}</div>
+      <div><h2>Flangeless wheels</h2><p>{{ g.flange }}</p><p>{{ g.flange_depth }}</p></div>
+    </div>
+
+    {% if g.status == 'draft' and g.review %}
+    <section class="review in" aria-labelledby="rev-h">
+      <h2 id="rev-h">For {{ g.brand.name }} and the product team // {{ g.review|length }} to check</h2>
+      <p class="micro micro-reg">Draft only. This box disappears when the guide is approved and is never in the PDFs.</p>
+      <ol>{% for r in g.review %}<li>{{ r }}</li>{% endfor %}</ol>
+    </section>
+    {% endif %}
+  </main>
+
+  <footer class="foot in">
+    <p class="micro micro-reg">MOC Products // 12306 Montague Street // Pacoima, CA 91331-2279 // 800.266.9226 // mocproducts.com</p>
+    <p class="micro">{{ g.docno }} // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}</p>
+  </footer>
+</div>
+</div>
+<script type="application/json" id="data">{{ data|safe }}</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const steps = { make: $("step-make"), type: $("step-type"), year: $("step-year"), result: $("step-result") };
+  const st = { make: null, type: null, year: null };
+  const show = (name) => { for (const k in steps) steps[k].hidden = k !== name; };
+  const mk = (k) => D.makes.find((m) => m.key === k);
+  const chip = (c, big) => '<span class="chip' + (big ? " big" : "") + " c-" + c.toLowerCase() + '">' + esc(c) + "</span>";
+  // "Most / some vehicles" rows are not a choice the tech can make: both answers are shown together.
+  const typeRows = (m) => m.rows.filter((r) => !st.type || r.type === st.type);
+  const varies = (rows) => rows.some((r) => new Set(r.codes).size > 1);
+  const stepCount = (m) => 1 + (m.types.length > 1 ? 1 : 0) + (varies(m.rows) ? 1 : 0);
+  const setStep = (n, of) => { $("stepno").textContent = n ? "Step " + n + " of " + of : "Answer"; };
+  const url = () => {
+    const p = new URLSearchParams();
+    if (st.make) p.set("make", st.make);
+    if (st.type) p.set("type", st.type);
+    if (st.year) p.set("year", st.year);
+    history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : ""));
+  };
+
+  function pickMake(k) {
+    const m = mk(k); if (!m) return;
+    st.make = k; st.type = null; st.year = null;
+    if (m.types.length > 1) {
+      $("t-make").textContent = m.make;
+      $("types").innerHTML = m.types.map((t) => '<button type="button" class="choice wide" data-type="' + esc(t) + '">' + esc(t) + "</button>").join("");
+      show("type"); setStep(2, stepCount(m)); url(); focusFirst("types"); return;
+    }
+    afterType();
+  }
+  function afterType() {
+    const m = mk(st.make);
+    if (varies(typeRows(m))) {
+      $("y-make").textContent = m.make + (st.type ? " // " + st.type : "");
+      $("years").innerHTML = D.years.map((y) => '<button type="button" class="choice" data-year="' + y + '">' + y + "</button>").join("");
+      show("year"); setStep(stepCount(m), stepCount(m)); url(); focusFirst("years"); return;
+    }
+    result();
+  }
+  function result() {
+    const m = mk(st.make), rows = typeRows(m), yi = st.year ? D.years.indexOf(+st.year) : 0;
+    $("r-what").textContent = m.make + (st.type ? " // " + st.type : "") + (st.year ? " // " + st.year : " // all years " + D.years[0] + " to " + D.years[D.years.length - 1]);
+    let html = "";
+    for (const r of rows) {
+      const code = r.codes[yi];
+      const parts = D.combos[code] || [code];
+      html += '<div class="ans">' + (rows.length > 1 && r.group ? '<p class="micro">' + esc(r.group) + "</p>" : "");
+      html += '<div class="ans-codes">' + parts.map((c) => {
+        const k = D.codes[c];
+        return '<div class="ans-code">' + chip(c, true) + '<div><p class="ans-kind">' + esc(k.kind) + "</p><p>" + esc(k.note) + "</p>" +
+          '<p class="micro micro-reg"><a href="#install-' + k.install + '">How to install</a></p></div>' + (k.art ? '<img src="img/' + D.slug + "/" + k.art + '" alt="' + esc(c) + ' clip profile">' : "") + "</div>";
+      }).join("") + "</div>";
+      if (parts.length > 1) html += '<p class="ans-note">' + parts.map((c) => esc(c) + " on " + (D.codes[c].kind.split("// ")[1] || "").toLowerCase()).join(", ") + ".</p>";
+      html += "</div>";
+    }
+    if (rows.length > 1 && rows.every((r) => /vehicles/i.test(r.group))) html += '<p class="ans-note"><b>Two answers.</b> The chart splits ' + esc(m.make) + " into most and some vehicles without naming models. Match the wheel's flange to the clip drawings below before you install.</p>";
+    html += '<ul class="checks"><li>Flange under 3/16 in deep, on one side only, or no flange: use an <b>adhesive</b> weight.</li><li>Check brake caliper clearance: 1/8 in minimum.</li></ul>';
+    $("answer").innerHTML = html;
+    show("result"); setStep(0); url();
+    $("step-result").scrollIntoView({ block: "nearest" });
+  }
+  function focusFirst(id) { const b = $(id).querySelector("button"); if (b) b.focus({ preventScroll: true }); }
+
+  $("makes").addEventListener("click", (e) => { const b = e.target.closest("[data-make]"); if (b) pickMake(b.dataset.make); });
+  $("types").addEventListener("click", (e) => { const b = e.target.closest("[data-type]"); if (b) { st.type = b.dataset.type; afterType(); } });
+  $("years").addEventListener("click", (e) => { const b = e.target.closest("[data-year]"); if (b) { st.year = b.dataset.year; result(); } });
+  document.querySelectorAll("[data-back]").forEach((b) => b.addEventListener("click", () => { st.make = st.type = st.year = null; $("q").value = ""; filter(); show("make"); setStep(1, 2); url(); $("q").focus(); }));
+  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+  function filter() {
+    const v = norm($("q").value); let n = 0, last = null;
+    for (const b of $("makes").children) { const hit = !v || norm(b.textContent).includes(v); b.hidden = !hit; if (hit) { n++; last = b; } }
+    $("nomake").hidden = n > 0;
+    return n === 1 ? last : null;
+  }
+  $("q").addEventListener("input", filter);
+  $("q").addEventListener("keydown", (e) => { if (e.key === "Enter") { const one = filter(); if (one) pickMake(one.dataset.make); } });
+
+  const p = new URLSearchParams(location.search);
+  const want = norm(p.get("make") || p.get("q") || "");
+  const m0 = want && D.makes.find((m) => m.key === want || norm(m.make) === want);
+  if (m0) {
+    st.make = m0.key;
+    const t = p.get("type"); if (t && m0.types.includes(t)) st.type = t;
+    const y = p.get("year"); if (y && D.years.includes(+y)) st.year = y;
+    if (m0.types.length > 1 && !st.type) pickMake(m0.key);
+    else if (varies(typeRows(m0)) && !st.year) afterType();
+    else result();
+  } else if (p.get("q")) { $("q").value = p.get("q"); filter(); }
+})();
+</script>
+</body>
+</html>

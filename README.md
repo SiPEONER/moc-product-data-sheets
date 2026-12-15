@@ -154,3 +154,11 @@ After the sheets, the build writes the public library site to `web/`: one card p
 ## Deploy
 
 Push to `main`; Vercel deploys `web/` to https://datasheets.mocproducts.app (Vercel project `moc-product-data-sheets-web`, Root Directory `web`, no build command). The project's `.vercel.app` addresses redirect to the custom domain (`web/vercel.json`). Run `python3 build.py` and commit `web/` together with any product change, so the live site always matches the data files.
+
+## Application Guides (MOC-APG, added 2026-12-15)
+
+- `guides/<slug>.json` is one guide: a lookup by make, model year and (where it matters) car or truck. `guides/img/<slug>/` holds its art; `guides/brands/` holds partner logos (vector paths copied exactly from the partner's own artwork, never redrawn).
+- `python3 tools/guides.py` builds `/guides/` (index), `/guides/<slug>` (the step-by-step lookup page, `guide_template.html`) and two PDFs per guide in `/guides/pdf/` (`guide_print.html`): a one-page shop poster sorted by product, and a two-page A to Z sheet (every make, then clip profiles, install steps and notes). The PDFs use the MOC Doc Spec standard header and footer; a partner logo replaces the MOC logo in the header.
+- A new guide is a new data file plus its art: no new design or code. Rows give one code per model year; `combos` lists combined codes (MC/T = MC on alloy wheels, T on steel wheels). Groups "Passenger cars" and "Trucks / SUVs" are a choice for the tech; "Most / Some vehicles" are shown together because the source names no models.
+- Links: `/guides/<slug>?make=bmw&year=2015` (and `&type=Trucks / SUVs`) opens straight on the answer; the QR codes on the PDFs point at the guide page.
+- First guide: Bison Wheel Weights (`wheel-weights`), from Bison's Wheel Weight Application Guide (2011 to 2025, 38 rows, every cell checked against the original's colors and text). Draft until Bison data review; its open questions are in the guide's `review` list and in the page's review box.

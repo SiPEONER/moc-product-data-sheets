@@ -1,0 +1,958 @@
+{
+ "slug": "wheel-weights",
+ "status": "draft",
+ "rev": "1.0",
+ "docno": "MOC-APG-WWT",
+ "brand": {
+  "name": "Bison",
+  "logo": "bison.svg",
+  "red": "#E53631",
+  "navy": "#1F1B2F"
+ },
+ "product": "Wheel Weights",
+ "title": "Wheel Weight Application Guide",
+ "subtitle": "For OEM alloy wheels",
+ "question": "Which wheel weight fits this wheel?",
+ "lead": "Pick the make, then the year. The guide shows the clip profile to use, or adhesive.",
+ "source": "Wheel_Weight_Application_Guide_BISON.pdf (Bison chart, 2011 to 2025 model years), sent by Andy 2026-12-15",
+ "years": [
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "codes": {
+  "MC": {
+   "name": "MC",
+   "kind": "Clip-on // Alloy wheels",
+   "note": "Primarily American",
+   "color": "#F1B925",
+   "ink": "#000000",
+   "art": "clip-mc.svg",
+   "install": "clip"
+  },
+  "FN": {
+   "name": "FN",
+   "kind": "Clip-on // Alloy wheels",
+   "note": "Primarily Asian",
+   "color": "#EC5E37",
+   "ink": "#000000",
+   "art": "clip-fn.svg",
+   "install": "clip"
+  },
+  "IAW": {
+   "name": "IAW",
+   "kind": "Clip-on // Alloy wheels",
+   "note": "Mixture of makes",
+   "color": "#3566B0",
+   "ink": "#FFFFFF",
+   "art": "clip-iaw.svg",
+   "install": "clip"
+  },
+  "P": {
+   "name": "P",
+   "kind": "Clip-on // Steel wheels",
+   "note": "Passenger cars",
+   "color": "#0E0F0F",
+   "ink": "#FFFFFF",
+   "art": "clip-p.svg",
+   "install": "clip"
+  },
+  "T": {
+   "name": "T",
+   "kind": "Clip-on // Steel wheels",
+   "note": "Trucks / SUVs / Vans",
+   "color": "#6D6E71",
+   "ink": "#FFFFFF",
+   "art": "clip-t.svg",
+   "install": "clip"
+  },
+  "Adhesive": {
+   "name": "Adhesive",
+   "kind": "Adhesive weight",
+   "note": "Stick-on segments",
+   "color": "#C8CBCC",
+   "ink": "#000000",
+   "art": "",
+   "install": "adhesive"
+  }
+ },
+ "combos": {
+  "MC/T": [
+   "MC",
+   "T"
+  ]
+ },
+ "rows": [
+  {
+   "make": "Acura",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Audi",
+   "group": "",
+   "codes": [
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "BMW",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Buick",
+   "group": "",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Cadillac",
+   "group": "Passenger cars",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Cadillac",
+   "group": "Trucks / SUVs",
+   "codes": [
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Chevrolet",
+   "group": "Passenger cars",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Chevrolet",
+   "group": "Trucks / SUVs",
+   "codes": [
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Chrysler",
+   "group": "All vehicles",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Dodge & Ram",
+   "group": "",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Fiat",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Ford",
+   "group": "Most vehicles",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Ford",
+   "group": "Some vehicles",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "GMC",
+   "group": "Passenger cars",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "GMC",
+   "group": "Trucks / SUVs",
+   "codes": [
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC/T",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Honda",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Hyundai",
+   "group": "Most vehicles",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Hyundai",
+   "group": "Some vehicles",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Infiniti",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Jaguar",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Jeep",
+   "group": "",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "MC"
+   ]
+  },
+  {
+   "make": "Kia",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Land Rover",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Lexus",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Lincoln",
+   "group": "",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "MC",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Mazda",
+   "group": "Most vehicles",
+   "codes": [
+    "MC",
+    "MC",
+    "MC",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Mazda",
+   "group": "Some vehicles",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Mercedes-Benz",
+   "group": "All vehicles",
+   "codes": [
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Mini",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Mitsubishi",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  },
+  {
+   "make": "Nissan",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Porsche",
+   "group": "",
+   "codes": [
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Scion",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Smart",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Subaru",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Toyota",
+   "group": "",
+   "codes": [
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN",
+    "FN"
+   ]
+  },
+  {
+   "make": "Volkswagen",
+   "group": "",
+   "codes": [
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive",
+    "Adhesive"
+   ]
+  },
+  {
+   "make": "Volvo",
+   "group": "",
+   "codes": [
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW",
+    "IAW"
+   ]
+  }
+ ],
+ "flange": "Modern OEM wheels may have a flange on one side only, or no flange at all. In that case, use an adhesive wheel weight.",
+ "flange_depth": "Some wheels have rim flanges that are only decorative and are not meant for clip-on weights. Any rim flange less than 3/16 in deep takes an adhesive wheel balance weight.",
+ "notes": [
+  "Always check brake caliper clearance to the wheel weight: 1/8 in minimum.",
+  "Using the wrong weight can impair brake operation or steering, or damage the vehicle.",
+  "Applications in this guide are for reference only and may not cover every make and model option.",
+  "All application information is subject to change without notice.",
+  "Wheel balance weights should always be installed by a professional technician."
+ ],
+ "install": {
+  "clip": {
+   "title": "Clip-on weight installation",
+   "steps": [
+    [
+     "clip-1.jpg",
+     "Refer to this guide to select the correct application. Test the fitment before you install."
+    ],
+    [
+     "clip-2.jpg",
+     "Place the weight on the rim flange. Make sure it is aligned."
+    ],
+    [
+     "clip-3.jpg",
+     "Install with the proper hammer. Never use the wrong equipment. Wear proper PPE."
+    ],
+    [
+     "clip-4.jpg",
+     "After installation, check the fitment: the weight must not move."
+    ]
+   ]
+  },
+  "adhesive": {
+   "title": "Adhesive weight installation",
+   "steps": [
+    [
+     "adh-1.jpg",
+     "Clean the area where the weight will go. Make sure there is no moisture or residue."
+    ],
+    [
+     "adh-2.jpg",
+     "Count the segments for the weight you need. Peel the backing."
+    ],
+    [
+     "adh-3.jpg",
+     "Place the center of the weight at the point of imbalance and work outward."
+    ],
+    [
+     "adh-4.jpg",
+     "Press firmly on every segment for a tight bond."
+    ]
+   ]
+  }
+ },
+ "review": [
+  "Ford, Hyundai and Mazda are split into \"most vehicles\" and \"some vehicles\" with no model list. Which models take which clip? Until then the guide shows both answers and tells the tech to match the flange to the clip drawings.",
+  "\"MC / T\" (Cadillac, Chevrolet and GMC trucks and SUVs): the guide reads it as MC on alloy wheels and T on steel wheels. Confirm.",
+  "The chart covers 2011 to 2025 only. Is there data for 2026 models, and for anything older than 2011?",
+  "Do the clip colors match the Bison weight boxes? The guide uses the chart's colors.",
+  "Bison part numbers for each clip type (MC, FN, IAW, P, T, adhesive), so the answer can name the box to grab.",
+  "Doc number MOC-APG-WWT (APG = Application Guide) is proposed, not approved."
+ ]
+}

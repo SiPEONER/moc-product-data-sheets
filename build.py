@@ -175,7 +175,7 @@ def part_numbers(p):
 
 # ---------- Shared shell (site.css + one nav for every library page) ----------
 LIBS = [("pds", "Data Sheets", ""), ("pas", "Ad Sheets", "ads"), ("charts", "Compatibility Charts", "charts/"),
-        ("tsb", "Service Bulletins", "tsb/"), ("images", "Product Images", "images/")]
+        ("tsb", "Service Bulletins", "tsb/"), ("guides", "Application Guides", "guides/"), ("images", "Product Images", "images/")]
 
 
 def lib_counts():
@@ -186,6 +186,7 @@ def lib_counts():
     return {"pds": sum(1 for p in products if has("pds", p)), "pas": sum(1 for p in products if has("pas", p)),
             "charts": len([f for f in (ROOT / "charts").glob("*.json") if not f.name.endswith(".source.json")]),
             "tsb": len(list((ROOT / "tsb").glob("*.json"))),
+            "guides": len(list((ROOT / "guides").glob("*.json"))),
             "images": max(len(im.read_text().splitlines()) - 1, 0) if im.exists() else 0}
 
 
