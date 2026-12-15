@@ -55,13 +55,18 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .col li { font-weight: 700; font-size: 8.4pt; line-height: 1.2; padding: 2.2pt 0 1.8pt; border-bottom: 0.75pt solid #000000; }
 .col li:last-child { border-bottom: 0; }
 .col li span { font-weight: 400; font-size: 6.8pt; }
-.steel { display: grid; grid-template-columns: 1fr 1fr 1.25in; gap: 0.16in; align-items: start; }
+.steel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; align-items: stretch; }
+.steel > :nth-child(2) { grid-column: span 2; }
+.steel .notes { padding-top: 1pt; }
 .steel .col-h .art { height: 0.42in; }
 .qr { border: 1.5pt solid #000000; padding: 7pt 8pt; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 5pt; }
 .qr img { width: 0.72in; height: 0.72in; display: block; }
 .qr p { font-size: 6.6pt; line-height: 1.3; }
-.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; }
+.checks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; }
+.checks > div { grid-column: span 2; min-width: 0; }
 .checks p, .notes p { font-size: 7.6pt; line-height: 1.4; }
+.chk { padding: 8pt; justify-content: center; }
+.chk p + p { margin-top: 5pt; }
 .notes p + p { margin-top: 2pt; }
 .ins { display: grid; grid-template-columns: 1fr 1fr; gap: 0.24in; }
 .ins ol { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5pt; counter-reset: s; }
@@ -73,15 +78,17 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .az { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.3in; }
 .az table { width: 100%; border-collapse: collapse; }
 .az th { text-align: left; font-weight: 700; font-size: 7pt; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 6pt 5pt 0; border-bottom: 1.5pt solid #000000; }
-.az td { padding: 3pt 6pt 2.5pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
+.az td { padding: 2.5pt 6pt 2pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
 .az td:last-child { padding-right: 0; }
 .az tr:last-child td { border-bottom: 1.5pt solid #000000; }
-.az td.mk { font-weight: 700; white-space: nowrap; }
+.az td.mk { font-weight: 700; white-space: nowrap; padding-top: 3.6pt; line-height: 1.1; }
 .az td.mk span { font-weight: 400; font-size: 7pt; }
-.az .sp { display: inline-block; white-space: nowrap; margin-right: 8pt; }
-.az .yrs { font-size: 7.4pt; margin-left: 4pt; }
-.legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.12in; }
-.legend div { border: 1pt solid #000000; padding: 5pt 5pt 4pt; display: flex; flex-direction: column; gap: 3pt; align-items: flex-start; }
+.az .sp { display: grid; grid-template-columns: 0.78in auto; align-items: center; white-space: nowrap; line-height: 1; }
+.az .sp + .sp { margin-top: 1pt; }
+.az .cs { display: inline-flex; gap: 2pt; }
+.az .yrs { font-size: 7.4pt; }
+.legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.16in; }
+.legend div { border: 1pt solid #000000; padding: 6pt 6pt 5pt; display: flex; flex-direction: column; gap: 3pt; align-items: flex-start; }
 .legend img { height: 0.36in; width: auto; }
 .legend p { font-size: 6.4pt; line-height: 1.25; }
 .foot-row { display: grid; grid-template-columns: 1fr 1.6in; gap: 0.16in; margin-top: auto; }
@@ -93,10 +100,10 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .band-slim .blogo { width: 0.62in; padding: 0.06in 0.08in; }
 .ins2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
 .ins2 ol { list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 6pt; }
-.ins2 li { counter-increment: s; display: grid; grid-template-columns: 1.25in 1fr; gap: 8pt; align-items: start; font-size: 8pt; line-height: 1.35; }
-.ins2 li img { width: 1.25in; height: auto; display: block; box-shadow: 0 0 0 0.5pt #000000; }
+.ins2 li { counter-increment: s; display: grid; grid-template-columns: 1.5in 1fr; gap: 8pt; align-items: start; font-size: 8pt; line-height: 1.35; }
+.ins2 li img { width: 1.5in; height: auto; display: block; box-shadow: 0 0 0 0.5pt #000000; }
 .ins2 li span::before { content: counter(s, decimal-leading-zero) " // "; font-weight: 900; }
-.qr p { overflow-wrap: anywhere; }
+.qr p { white-space: nowrap; font-size: 6.2pt; }
 .legend img { height: 0.5in !important; }
 
 /* ---------- Standard footer (MOC Doc Spec 4e) ---------- */
@@ -137,7 +144,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
           <div class="col-h"><div class="lab"><span class="chip c-{{ col.code|lower }} code">{{ col.label }}</span><span class="micro">{{ col.note }}</span></div><img class="art" src="{{ assets }}/img/{{ g.slug }}/{{ col.art }}" alt=""></div>
           <ul>{% for e in col.entries %}<li>{{ e.make }}{% if e.sub %} <span>{{ e.sub }}</span>{% endif %}</li>{% else %}<li><span>Steel wheels on passenger cars</span></li>{% endfor %}</ul>
         </div>{% endfor %}
-        <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url }}</p></div>
+        <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url.split("/")[0] }}<br>/{{ short_url.split("/", 1)[1] }}</p></div>
       </div>
     </section>
     <section class="checks">
@@ -148,12 +155,12 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
     <section>
       <h2 class="h">01 // Every make, A to Z</h2>
       <div class="az">{% for half in az_halves %}<table><thead><tr><th>Make</th><th>Weight // years</th></tr></thead><tbody>
-        {% for r in half %}<tr><td class="mk">{{ r.make }}{% if r.group %} <span>// {{ r.group }}</span>{% endif %}</td><td>{% for s in r.spans %}<span class="sp">{% for c in s.codes %}<span class="chip c-{{ c|lower }}">{{ c }}</span> {% endfor %}{% if r.spans|length > 1 %}<span class="yrs">{{ s.years }}</span>{% endif %}</span>{% endfor %}</td></tr>{% endfor %}
+        {% for r in half %}<tr><td class="mk">{{ r.make }}{% if r.group %} <span>// {{ r.group }}</span>{% endif %}</td><td>{% for s in r.spans %}<span class="sp"><span class="cs">{% for c in s.codes %}<span class="chip c-{{ c|lower }}">{{ c }}</span>{% endfor %}</span>{% if r.spans|length > 1 %}<span class="yrs">{{ s.years }}</span>{% endif %}</span>{% endfor %}</td></tr>{% endfor %}
       </tbody></table>{% endfor %}</div>
     </section>
     <div class="foot-row">
       <div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.notes[0] }}</p><p>Clip profiles, install steps and notes are on the back.</p></div>
-      <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url }}</p></div>
+      <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url.split("/")[0] }}<br>/{{ short_url.split("/", 1)[1] }}</p></div>
     </div>
   {% endif %}
   </main>
@@ -177,14 +184,14 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
   <main class="body">
     <section>
       <h2 class="h">02 // Clip profiles</h2>
-      <div class="legend">{% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div><img src="{{ assets }}/img/{{ g.slug }}/{{ c.art }}" alt=""><span class="chip c-{{ k|lower }}">{{ k }}</span><p>{{ c.kind }}<br>{{ c.note }}</p></div>{% endfor %}<div><img src="{{ assets }}/img/{{ g.slug }}/flange-depth.svg" alt=""><span class="chip c-adhesive">Adhesive</span><p>Flange under 3/16 in, one side only, or none</p></div></div>
+      <div class="legend">{% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div><img src="{{ assets }}/img/{{ g.slug }}/{{ c.art }}" alt=""><span class="chip c-{{ k|lower }}">{{ k }}</span><p><b>{{ c.kind|replace('Clip-on // ','') }}</b><br>{{ c.note }}</p></div>{% endfor %}<div><img src="{{ assets }}/img/{{ g.slug }}/flange-depth.svg" alt=""><span class="chip c-adhesive">Adhesive</span><p><b>Under 3/16 in</b><br>or no flange</p></div></div>
     </section>
     <section class="ins2">
       {% for key in ['clip','adhesive'] %}{% set ins = g.install[key] %}<div><h2 class="h">{{ "%02d"|format(loop.index + 2) }} // {{ ins.title }}</h2><ol>{% for img, t in ins.steps %}<li><img src="{{ assets }}/img/{{ g.slug }}/{{ img }}" alt=""><span>{{ t }}</span></li>{% endfor %}</ol></div>{% endfor %}
     </section>
     <div class="foot-row">
       <div class="notes"><h2 class="h">05 // Important</h2><p><b>{{ g.flange }}</b></p><p>{{ g.flange_depth }}</p>{% for n in g.notes %}<p>{{ n }}</p>{% endfor %}</div>
-      <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url }}</p></div>
+      <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url.split("/")[0] }}<br>/{{ short_url.split("/", 1)[1] }}</p></div>
     </div>
   </main>
   <footer class="foot">

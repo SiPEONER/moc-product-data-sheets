@@ -25,7 +25,7 @@
 
   <main id="main">
     <header class="hero in">
-      <div class="brandrow"><img class="blogo" src="brands/{{ g.brand.logo }}" alt="{{ g.brand.name }}" width="52" height="65"><p class="micro">{{ g.brand.name }} // {{ g.product }}<br><span class="micro-reg">Doc no. {{ g.docno }} // Application guide // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}</span></p></div>
+      <div class="brandrow kicker"><img class="blogo" src="brands/{{ g.brand.logo }}" alt="{{ g.brand.name }}" width="52" height="65"><p class="micro">{{ g.brand.name }} // {{ g.product }}<br><span class="micro-reg">Doc no. {{ g.docno }} // Application guide // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}</span></p></div>
       <h1 class="title">{{ g.title }}</h1>
       <p class="lead">{{ g.lead }}</p>
       <div class="actions">
@@ -34,7 +34,7 @@
     </header>
 
     <section class="lookup" aria-labelledby="s1">
-      <div class="sec-head in"><h2 id="s1" class="sec-title">01 // Find the weight</h2><span class="micro" id="stepno">Step 1 of 2</span></div>
+      <div class="sec-head in"><h2 id="s1" class="sec-title">01 // Find the weight</h2><span class="micro nw" id="stepno">Step 1 of 2</span></div>
 
       <div class="step in" id="step-make">
         <p class="ask">Which make?</p>
@@ -63,23 +63,23 @@
     </section>
 
     <section aria-labelledby="s2">
-      <div class="sec-head in"><h2 id="s2" class="sec-title">02 // All makes A to Z</h2><span class="micro">{{ g.makes|length }} makes</span></div>
+      <div class="sec-head in"><h2 id="s2" class="sec-title">02 // All makes A to Z</h2><span class="micro nw">{{ g.makes|length }} makes</span></div>
       <dl class="az">
-        {% for r in g.az %}<div class="azrow in"><dt>{{ r.make }}{% if r.group %} <span>{{ r.group }}</span>{% endif %}</dt><dd>{% for s in r.spans %}<span class="span">{% for c in s.codes %}<span class="chip c-{{ c|lower }}">{{ c }}</span>{% endfor %}{% if r.spans|length > 1 %}<span class="yrs">{{ s.years }}</span>{% endif %}</span>{% endfor %}</dd></div>
+        {% for r in g.az %}<div class="azrow in"><dt>{{ r.make }}{% if r.group %} <span>{{ r.group }}</span>{% endif %}</dt><dd>{% for s in r.spans %}<span class="span"><span class="cs">{% for c in s.codes %}<span class="chip c-{{ c|lower }}">{{ c }}</span>{% endfor %}</span>{% if r.spans|length > 1 %}<span class="yrs">{{ s.years }}</span>{% endif %}</span>{% endfor %}</dd></div>
         {% endfor %}
       </dl>
     </section>
 
     <section aria-labelledby="s3">
-      <div class="sec-head in"><h2 id="s3" class="sec-title">03 // Clip profiles</h2><span class="micro">Match the clip to the flange</span></div>
+      <div class="sec-head in"><h2 id="s3" class="sec-title">03 // Clip profiles</h2><span class="micro nw">6 types</span></div>
       <div class="cards profiles">
-        {% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div class="prof"><img src="img/{{ g.slug }}/{{ c.art }}" alt="{{ k }} clip profile"><span class="chip big c-{{ k|lower }}">{{ k }}</span><span class="micro">{{ c.kind }}</span><span>{{ c.note }}</span></div>
-        {% endfor %}<div class="prof"><img src="img/{{ g.slug }}/flange-depth.svg" alt="Flange depth, 3/16 in minimum"><span class="chip big c-adhesive">Adhesive</span><span class="micro">Under 3/16 in or no flange</span><span>{{ g.flange_depth }}</span></div>
+        {% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div class="prof"><img src="img/{{ g.slug }}/{{ c.art }}" alt="{{ k }} clip profile"><span class="chip mid c-{{ k|lower }}">{{ k }}</span><span class="micro">{{ c.kind }}</span><span>{{ c.note }}</span></div>
+        {% endfor %}<div class="prof"><img src="img/{{ g.slug }}/flange-depth.svg" alt="Flange depth, 3/16 in minimum"><span class="chip mid c-adhesive">Adhesive</span><span class="micro">Adhesive weight</span><span>Flange under 3/16 in, on one side only, or none</span></div>
       </div>
     </section>
 
     <section aria-labelledby="s4" id="install">
-      <div class="sec-head in"><h2 id="s4" class="sec-title">04 // Install</h2><span class="micro">Clip-on and adhesive</span></div>
+      <div class="sec-head in"><h2 id="s4" class="sec-title">04 // Install</h2><span class="micro nw">2 methods</span></div>
       <div class="installs">
         {% for key in ['clip','adhesive'] %}{% set ins = g.install[key] %}<div class="ins in" id="install-{{ key }}"><h3 class="micro">{{ ins.title }}</h3><ol>{% for img, t in ins.steps %}<li><img src="img/{{ g.slug }}/{{ img }}" alt="" width="240" height="165"><span>{{ t }}</span></li>{% endfor %}</ol></div>
         {% endfor %}
