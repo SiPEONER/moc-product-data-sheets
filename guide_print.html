@@ -70,7 +70,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .chk p + p { margin-top: 5pt; }
 .notes p + p { margin-top: 5pt; }
 .fine { font-size: 6.5pt; line-height: 1.4; }
-.fine p { font-size: 6.5pt !important; line-height: 1.4 !important; }
+.fine p { font-size: 6.5pt !important; line-height: 1.4 !important; text-wrap: balance; }
 .fine p + p { margin-top: 2pt; }
 .body > .fine { margin-top: auto; }
 .look .lk { display: flex; gap: 12pt; align-items: flex-start; }
@@ -159,7 +159,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
     </section>
     <section class="checks">
       <div class="look"><h2 class="h">04 // Look it up on your phone</h2><div class="lk"><img src="{{ qr }}" alt=""><div><p class="lk-t">Scan, pick the make and the year, and get the weight. Always the current data.</p><p class="micro micro-reg lk-u">{{ short_url }}</p></div></div></div>
-      <div><h2 class="h">05 // Important</h2><div class="fine">{% for n in g.notes[1:] %}<p>{{ n }}</p>{% endfor %}</div></div>
+      <div><h2 class="h">05 // Important</h2><div class="fine"><p>{{ g.notes[1:]|join(" ") }}</p></div></div>
     </section>
   {% else %}
     <section>
@@ -203,7 +203,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       <div><h2 class="h">07 // Flanges</h2><div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.flange_depth }}</p></div></div>
       <div><h2 class="h">08 // Before you install</h2><div class="notes"><p>{{ g.notes[0] }}</p></div></div>
     </section>
-    <div class="fine">{% for n in g.notes[1:] %}<p>{{ n }}</p>{% endfor %}</div>
+    <div class="fine"><p>{{ g.notes[1:]|join(" ") }}</p></div>
   </main>
   <footer class="foot">
     <div class="addr">
