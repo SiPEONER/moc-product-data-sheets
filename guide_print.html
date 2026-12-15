@@ -23,27 +23,27 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .micro-reg { font-weight: 400; }
 
 /* ---------- Standard header (MOC Doc Spec 3g) ---------- */
-.band { background: #000000; color: #ffffff; padding: 0.42in 0.7in 0.3in; position: relative; flex: none; }
+.band { background: #000000; color: #ffffff; padding: 0.45in 0.7in 0.34in; position: relative; flex: none; }
 .band .cat { font-weight: 900; }
 .band .type { margin-top: 3pt; }
 .blogo { position: absolute; top: 0.25in; right: 0.25in; width: 0.8in; height: 0.8in; background: #ffffff; padding: 0.1in; display: flex; align-items: center; justify-content: center; }
 .blogo img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
-.title { margin-top: 0.2in; max-width: 6.1in; font-weight: 900; font-size: 28pt; line-height: 0.98; letter-spacing: -0.01em; text-transform: uppercase; }
+.title { margin-top: 11pt; max-width: 6.5in; font-weight: 900; font-size: 34pt; line-height: 0.98; letter-spacing: -0.01em; text-transform: uppercase; }
 .sub { margin-top: 8pt; }
 .draft { background: #ffffff; color: #000000; border-bottom: 1.5pt solid #000000; text-align: center; padding: 5pt 0 4pt; flex: none; }
 
 /* ---------- Body ---------- */
-.body { padding: 0.18in 0.7in 0; flex: 1; display: flex; flex-direction: column; gap: 9pt; }
-.h { font-weight: 900; font-size: 8pt; letter-spacing: 0.1em; text-transform: uppercase; border-bottom: 1.5pt solid #000000; padding-bottom: 4pt; margin-bottom: 5pt; line-height: 1.2; }
+.body { padding: 0.2in 0.7in 0; flex: 1; display: flex; flex-direction: column; gap: 12pt; }
+.h { font-weight: 900; font-size: 8pt; letter-spacing: 0.1em; text-transform: uppercase; border-bottom: 2px solid #000000; padding-bottom: 5pt; margin-bottom: 9pt; line-height: 1.2; }
 .chip { display: inline-block; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1; padding: 3pt 4.5pt 2.2pt; font-size: 7pt; }
 .c-mc { background: #F1B925; color: #000000; } .c-fn { background: #EC5E37; color: #000000; } .c-iaw { background: #3566B0; color: #ffffff; }
 .c-p { background: #0E0F0F; color: #ffffff; } .c-t { background: #6D6E71; color: #ffffff; } .c-adhesive { background: #C8CBCC; color: #000000; }
 
 /* Poster: one column per weight on the shelf */
 .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; }
-.col { border: 1.5pt solid #000000; display: flex; flex-direction: column; }
-.col-h { display: flex; align-items: center; justify-content: space-between; gap: 6pt; padding: 6pt 7pt 5pt; border-bottom: 1.5pt solid #000000; }
-.cols .col-h { height: 0.8in; }
+.col { display: flex; flex-direction: column; }
+.col-h { display: flex; align-items: center; justify-content: space-between; gap: 6pt; padding: 0 0 7pt; border-bottom: 2px solid #000000; }
+.cols .col-h, .steel .col-h { height: 0.66in; }
 .col-h .lab { display: flex; flex-direction: column; gap: 4pt; align-items: flex-start; }
 .col-h .lab .micro { font-size: 6.4pt; }
 .col-h .code { font-weight: 900; font-size: 17pt; letter-spacing: 0.02em; line-height: 1; padding: 4pt 6pt 3pt; }
@@ -51,25 +51,27 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .col-h .art { height: 0.5in; width: auto; display: block; flex: none; }
 .col-h .art.flange { height: 0.62in; }
 .col .note { padding: 5pt 8pt 4pt; border-bottom: 1pt solid #000000; }
-.col ul { list-style: none; padding: 4pt 8pt 7pt; }
-.col li { font-weight: 700; font-size: 8.4pt; line-height: 1.2; padding: 2.2pt 0 1.8pt; border-bottom: 0.75pt solid #000000; }
-.col li:last-child { border-bottom: 0; }
-.col li span { font-weight: 400; font-size: 6.8pt; }
+.col ul { list-style: none; padding: 0; }
+.col li { font-weight: 700; font-size: 8.6pt; line-height: 1.2; padding: 2.4pt 0 2pt; border-bottom: 0.75pt solid #000000; }
+
+.col li span { font-weight: 400; font-size: 7pt; }
 .steel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; align-items: stretch; }
 .steel > :nth-child(2) { grid-column: span 2; }
-.steel { grid-auto-rows: 1.45in; }
-.steel .qr { align-self: stretch; }
 .steel .notes { padding-top: 1pt; }
 .steel .col-h .art { height: 0.42in; }
-.qr { height: 1.45in; box-sizing: border-box; align-self: end; border: 1.5pt solid #000000; padding: 7pt 8pt; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 5pt; }
-.qr img { width: 0.72in; height: 0.72in; display: block; }
+.qr { align-self: start; padding: 0; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 6pt; }
+.qr img { width: 0.9in; height: 0.9in; display: block; }
 .qr p { font-size: 6.6pt; line-height: 1.3; }
 .checks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; }
 .checks > div { grid-column: span 2; min-width: 0; }
-.checks p, .notes p { font-size: 7.6pt; line-height: 1.4; }
+.checks p, .notes p { font-size: 9pt; line-height: 1.45; }
 .chk { padding: 8pt; justify-content: center; }
 .chk p + p { margin-top: 5pt; }
-.notes p + p { margin-top: 2pt; }
+.notes p + p { margin-top: 5pt; }
+.fine { font-size: 6.5pt; line-height: 1.4; }
+.fine p { font-size: 6.5pt !important; line-height: 1.4 !important; }
+.fine p + p { margin-top: 2pt; }
+.notes .fine { margin-top: 8pt; }
 .ins { display: grid; grid-template-columns: 1fr 1fr; gap: 0.24in; }
 .ins ol { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5pt; counter-reset: s; }
 .ins li { counter-increment: s; font-size: 6.4pt; line-height: 1.3; }
@@ -80,21 +82,22 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .az { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.3in; }
 .az table { width: 100%; border-collapse: collapse; }
 .az th { text-align: left; font-weight: 700; font-size: 7pt; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 6pt 5pt 0; border-bottom: 1.5pt solid #000000; }
-.az td { padding: 2.3pt 6pt 1.8pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
+.az td { padding: 2pt 6pt 1.5pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
 .az td:last-child { padding-right: 0; }
 .az tr:last-child td { border-bottom: 1.5pt solid #000000; }
-.az td.mk { font-weight: 700; white-space: nowrap; padding-top: 3.4pt; line-height: 1.1; }
+.az td.mk { font-weight: 700; white-space: nowrap; padding-top: 3.1pt; line-height: 1.1; }
 .az td.mk span { font-weight: 400; font-size: 7pt; }
 .az .sp { display: grid; grid-template-columns: 0.78in auto; align-items: center; white-space: nowrap; line-height: 1; }
 .az .sp + .sp { margin-top: 1pt; }
 .az .cs { display: inline-flex; gap: 2pt; }
 .az .yrs { font-size: 7.4pt; }
 .legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.16in; }
-.legend div { border: 1pt solid #000000; padding: 6pt 6pt 5pt; display: flex; flex-direction: column; gap: 3pt; align-items: flex-start; }
+.legend div { padding: 0; display: flex; flex-direction: column; gap: 3pt; align-items: flex-start; }
 .legend img { height: 0.36in; width: auto; }
-.legend p { font-size: 6.4pt; line-height: 1.25; }
+.legend p { font-size: 7.4pt; line-height: 1.3; }
 .foot-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; margin-top: auto; align-items: end; }
 .foot-row > :first-child { grid-column: span 3; }
+.foot-row .qr { align-self: end; }
 
 
 .page + .page { break-before: page; }
@@ -103,10 +106,10 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 
 .ins2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
 .ins2 ol { list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 6pt; }
-.ins2 li { counter-increment: s; display: grid; grid-template-columns: 1.5in 1fr; gap: 8pt; align-items: start; font-size: 8pt; line-height: 1.35; }
-.ins2 li img { width: 1.5in; height: auto; display: block; box-shadow: 0 0 0 0.5pt #000000; }
+.ins2 li { counter-increment: s; display: grid; grid-template-columns: 1.3in 1fr; gap: 10pt; align-items: start; font-size: 9pt; line-height: 1.45; }
+.ins2 li img { width: 1.3in; height: auto; display: block; box-shadow: 0 0 0 0.5pt #000000; }
 .ins2 li span::before { content: counter(s, decimal-leading-zero) " // "; font-weight: 900; }
-.qr p { white-space: nowrap; font-size: 6.2pt; }
+.qr p { white-space: nowrap; font-size: 6.5pt; line-height: 1.35; }
 .legend img { height: 0.5in !important; }
 
 /* ---------- Standard footer (MOC Doc Spec 4e) ---------- */
@@ -115,7 +118,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .foot .micro { font-size: 6.5pt; white-space: nowrap; }
 .foot .addr p + p { margin-top: 4pt; }
 .foot .docno { font-size: 7.5pt; font-weight: 900; text-align: right; white-space: normal; flex: none; }
-.foot .docno .pg { display: block; margin-top: 4pt; }
+.foot .docno { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -151,8 +154,8 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       </div>
     </section>
     <section class="checks">
-      <div><h2 class="h">03 // Before you install</h2><div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.flange_depth }}</p><p>{{ g.notes[0] }}</p></div></div>
-      <div><h2 class="h">04 // Important</h2><div class="notes">{% for n in g.notes[1:] %}<p>{{ n }}</p>{% endfor %}</div></div>
+      <div><h2 class="h">03 // Before you install</h2><div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.notes[0] }}</p></div></div>
+      <div><h2 class="h">04 // Important</h2><div class="fine">{% for n in g.notes[1:] %}<p>{{ n }}</p>{% endfor %}</div></div>
     </section>
   {% else %}
     <section>
@@ -162,7 +165,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       </tbody></table>{% endfor %}</div>
     </section>
     <div class="foot-row">
-      <div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.notes[0] }}</p><p>Clip profiles, install steps and notes are on the back.</p></div>
+      <div class="notes"><p><b>{{ g.flange }}</b></p><p>{{ g.notes[0] }}</p></div>
       <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url.split("/")[0] }}<br>/{{ short_url.split("/", 1)[1] }}</p></div>
     </div>
   {% endif %}
@@ -173,7 +176,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       <p class="slogan">One Partner. One Invoice. One Solution.</p>
       <p class="micro micro-reg">12306 Montague Street // Pacoima, CA 91331-2279 // 800.266.9226 // mocproducts.com</p>
     </div>
-    <p class="micro docno">{{ doc.docno }} // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}{% if doc.kind_key == 'az' %}<span class="pg">1 / 2</span>{% endif %}</p>
+    <p class="micro docno">{{ doc.docno }} // Rev {{ g.rev }}</p>
   </footer>
 </div>
 {% if doc.kind_key == 'az' %}
@@ -193,7 +196,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       {% for key in ['clip','adhesive'] %}{% set ins = g.install[key] %}<div><h2 class="h">{{ "%02d"|format(loop.index + 2) }} // {{ ins.title }}</h2><ol>{% for img, t in ins.steps %}<li><img src="{{ assets }}/img/{{ g.slug }}/{{ img }}" alt=""><span>{{ t }}</span></li>{% endfor %}</ol></div>{% endfor %}
     </section>
     <div class="foot-row">
-      <div class="notes"><h2 class="h">05 // Important</h2><p><b>{{ g.flange }}</b></p><p>{{ g.flange_depth }}</p>{% for n in g.notes %}<p>{{ n }}</p>{% endfor %}</div>
+      <div class="notes"><h2 class="h">05 // Important</h2><p><b>{{ g.flange }}</b></p><p>{{ g.flange_depth }}</p><p>{{ g.notes[0] }}</p><div class="fine">{% for n in g.notes[1:] %}<p>{{ n }}</p>{% endfor %}</div></div>
       <div class="qr"><img src="{{ qr }}" alt=""><p><b>Look up any make</b><br>{{ short_url.split("/")[0] }}<br>/{{ short_url.split("/", 1)[1] }}</p></div>
     </div>
   </main>
@@ -202,7 +205,7 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
       <p class="slogan">One Partner. One Invoice. One Solution.</p>
       <p class="micro micro-reg">12306 Montague Street // Pacoima, CA 91331-2279 // 800.266.9226 // mocproducts.com</p>
     </div>
-    <p class="micro docno">{{ doc.docno }} // Rev {{ g.rev }}{% if g.status == 'draft' %} draft{% endif %}<span class="pg">2 / 2</span></p>
+    <p class="micro docno">{{ doc.docno }} // Rev {{ g.rev }}</p>
   </footer>
 </div>
 {% endif %}
