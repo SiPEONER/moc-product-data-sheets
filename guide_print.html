@@ -26,8 +26,8 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .band { background: #000000; color: #ffffff; padding: 0.42in 0.7in 0.3in; position: relative; flex: none; }
 .band .cat { font-weight: 900; }
 .band .type { margin-top: 3pt; }
-.blogo { position: absolute; top: 0.25in; right: 0.25in; width: 0.86in; background: #ffffff; padding: 0.09in 0.11in; }
-.blogo img { width: 100%; height: auto; display: block; }
+.blogo { position: absolute; top: 0.25in; right: 0.25in; width: 0.8in; height: 0.8in; background: #ffffff; padding: 0.1in; display: flex; align-items: center; justify-content: center; }
+.blogo img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
 .title { margin-top: 0.2in; max-width: 6.1in; font-weight: 900; font-size: 28pt; line-height: 0.98; letter-spacing: -0.01em; text-transform: uppercase; }
 .sub { margin-top: 8pt; }
 .draft { background: #ffffff; color: #000000; border-bottom: 1.5pt solid #000000; text-align: center; padding: 5pt 0 4pt; flex: none; }
@@ -57,9 +57,11 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .col li span { font-weight: 400; font-size: 6.8pt; }
 .steel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; align-items: stretch; }
 .steel > :nth-child(2) { grid-column: span 2; }
+.steel { grid-auto-rows: 1.45in; }
+.steel .qr { align-self: stretch; }
 .steel .notes { padding-top: 1pt; }
 .steel .col-h .art { height: 0.42in; }
-.qr { border: 1.5pt solid #000000; padding: 7pt 8pt; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 5pt; }
+.qr { height: 1.45in; box-sizing: border-box; align-self: end; border: 1.5pt solid #000000; padding: 7pt 8pt; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 5pt; }
 .qr img { width: 0.72in; height: 0.72in; display: block; }
 .qr p { font-size: 6.6pt; line-height: 1.3; }
 .checks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; }
@@ -78,10 +80,10 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .az { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.3in; }
 .az table { width: 100%; border-collapse: collapse; }
 .az th { text-align: left; font-weight: 700; font-size: 7pt; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 6pt 5pt 0; border-bottom: 1.5pt solid #000000; }
-.az td { padding: 2.5pt 6pt 2pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
+.az td { padding: 2.3pt 6pt 1.8pt 0; border-bottom: 0.75pt solid #000000; vertical-align: top; font-size: 8.6pt; line-height: 1.25; }
 .az td:last-child { padding-right: 0; }
 .az tr:last-child td { border-bottom: 1.5pt solid #000000; }
-.az td.mk { font-weight: 700; white-space: nowrap; padding-top: 3.6pt; line-height: 1.1; }
+.az td.mk { font-weight: 700; white-space: nowrap; padding-top: 3.4pt; line-height: 1.1; }
 .az td.mk span { font-weight: 400; font-size: 7pt; }
 .az .sp { display: grid; grid-template-columns: 0.78in auto; align-items: center; white-space: nowrap; line-height: 1; }
 .az .sp + .sp { margin-top: 1pt; }
@@ -91,13 +93,14 @@ body { font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif; -webkit-p
 .legend div { border: 1pt solid #000000; padding: 6pt 6pt 5pt; display: flex; flex-direction: column; gap: 3pt; align-items: flex-start; }
 .legend img { height: 0.36in; width: auto; }
 .legend p { font-size: 6.4pt; line-height: 1.25; }
-.foot-row { display: grid; grid-template-columns: 1fr 1.6in; gap: 0.16in; margin-top: auto; }
+.foot-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; margin-top: auto; align-items: end; }
+.foot-row > :first-child { grid-column: span 3; }
 
 
 .page + .page { break-before: page; }
-.band-slim { height: 1.15in; padding-top: 0.32in; }
+.band-slim { height: 1.3in; padding-top: 0.32in; }
 .slim-name { margin-top: 12pt; font-weight: 900; font-size: 18pt; line-height: 1; letter-spacing: -0.01em; text-transform: uppercase; }
-.band-slim .blogo { width: 0.62in; padding: 0.06in 0.08in; }
+
 .ins2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
 .ins2 ol { list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 6pt; }
 .ins2 li { counter-increment: s; display: grid; grid-template-columns: 1.5in 1fr; gap: 8pt; align-items: start; font-size: 8pt; line-height: 1.35; }
