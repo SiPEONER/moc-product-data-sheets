@@ -13,7 +13,7 @@ Data rules:
   such as "MC/T" is listed in "combos" (MC on alloy wheels, T on steel wheels).
 - A group of "Passenger cars" or "Trucks / SUVs" is a choice the tech makes. "Most vehicles" / "Some vehicles"
   are not (the source names no models), so both answers are shown together.
-Drafts carry a draft strip and stay noindex, like the charts.
+Drafts carry a draft strip, like the charts. Every guide page stays noindex until Andy approves launch of the whole library.
 """
 import json, pathlib, re, shutil, sys
 from jinja2 import Environment, FileSystemLoader, select_autoescape
