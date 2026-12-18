@@ -76,6 +76,7 @@
         {% for k in ['MC','FN','IAW','P','T'] %}{% set c = g.codes[k] %}<div class="prof"><img src="img/{{ g.slug }}/{{ c.art }}" alt="{{ k }} clip profile"><span class="chip mid c-{{ k|lower }}">{{ k }}</span><span class="micro">{{ c.kind }}</span><span>{{ c.note }}</span></div>
         {% endfor %}<div class="prof"><img src="img/{{ g.slug }}/flange-depth.svg" alt="Flange depth, 3/16 in minimum"><span class="chip mid c-adhesive">Adhesive</span><span class="micro">Adhesive weight</span><span>Flange under 3/16 in, on one side only, or none</span></div>
       </div>
+      {% if g.finish %}<p class="finish in">{{ g.finish }}</p>{% endif %}
     </section>
 
     <section aria-labelledby="s4" id="install">

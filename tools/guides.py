@@ -209,6 +209,7 @@ GUIDE_CSS = """<style>
 .azrow dd .span:has(.yrs) .cs { min-width: 92px; }
 .yrs { font-size: 14px; }
 @media (max-width: 600px) { .azrow { grid-template-columns: 1fr; } }
+.finish { margin-top: 16px; font-size: 14px; line-height: 1.5; }
 .profiles { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 @media (max-width: 600px) { .profiles { grid-template-columns: 1fr 1fr; } .prof img { height: 72px; } }
 .prof { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 24px var(--pad) 28px; }

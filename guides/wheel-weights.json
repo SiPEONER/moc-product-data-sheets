@@ -256,7 +256,7 @@
     "MC/T",
     "MC/T",
     "MC/T",
-    "MC/T",
+    "MC",
     "MC",
     "MC",
     "MC",
@@ -403,7 +403,7 @@
     "MC/T",
     "MC/T",
     "MC/T",
-    "MC/T",
+    "MC",
     "MC",
     "MC",
     "MC",
@@ -896,6 +896,7 @@
  ],
  "flange": "Modern OEM wheels may have a flange on one side only, or no flange at all. In that case, use an adhesive wheel weight.",
  "flange_depth": "Some wheels have rim flanges that are only decorative and are not meant for clip-on weights. Any rim flange less than 3/16 in deep takes an adhesive wheel balance weight.",
+ "finish": "Clips come grey or black coated, in lead, zinc or steel.",
  "notes": [
   "Always check brake caliper clearance to the wheel weight: 1/8 in minimum.",
   "Using the wrong weight can impair brake operation or steering, or damage the vehicle.",
@@ -949,8 +950,7 @@
  },
  "review": [
   "Ford, Hyundai and Mazda are split into \"most vehicles\" and \"some vehicles\" with no model list. Which models take which clip? Until then the guide shows both answers and tells the tech to match the flange to the clip drawings.",
-  "\"MC / T\" (Cadillac, Chevrolet and GMC trucks and SUVs): the guide reads it as MC on alloy wheels and T on steel wheels. Confirm.",
-  "Do the clip colors match the Bison weight boxes? The guide uses the chart's colors.",
-  "Bison part numbers for each clip type (MC, FN, IAW, P, T, adhesive), so the answer can name the box to grab."
+  "Trucks and SUVs from 2021 on that come on steel wheels (for example the 2023 GMC Sierra 1500 Pro, 17 in steel standard): the guide shows MC only from 2021, as Andy confirmed. Do these steel-wheel trucks still take T?",
+  "Bison part numbers for each clip type (MC, FN, IAW, P, T, adhesive): lead, zinc or steel, or all three? Then the answer can name the box to grab."
  ]
 }
