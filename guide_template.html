@@ -92,13 +92,7 @@
       <div><h2>Flangeless wheels</h2><p>{{ g.flange }}</p><p>{{ g.flange_depth }}</p></div>
     </div>
 
-    {% if g.status == 'draft' and g.review %}
-    <section class="review in" aria-labelledby="rev-h">
-      <h2 id="rev-h">For {{ g.brand.name }} and the product team // {{ g.review|length }} to check</h2>
-      <p class="micro micro-reg">Draft only. This box disappears when the guide is approved and is never in the PDFs.</p>
-      <ol>{% for r in g.review %}<li>{{ r }}</li>{% endfor %}</ol>
-    </section>
-    {% endif %}
+    {# Review questions stay in the guide data (g.review) and the project doc; not shown on the page (Andy, 2026-12-18). #}
   </main>
 
   <footer class="foot in">
